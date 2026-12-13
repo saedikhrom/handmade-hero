@@ -1,5 +1,5 @@
-@echo 0ff 
-mkdir ..\..\build
+@echo off
+mkdir ..\..\build 2>nul
 pushd ..\..\build
-cl w:\handmade-hero\src\win32_handmade.cpp
+cl -Zi w:\handmade-hero\src\win32_handmade.cpp user32.lib
 popd
